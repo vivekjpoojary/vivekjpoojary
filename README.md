@@ -57,11 +57,10 @@ I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be Universi
 | [**Funnel Drop-off Analysis**](https://github.com/vivekjpoojary/funnel-dropoff-analysis) | Analysis of a signup/checkout funnel to pinpoint the biggest user drop-off stage (~46% loss at one step) | Python · Pandas |
 
 ---
-
 ### GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true&cache_seconds=1" />
 </p>
 
 ---
