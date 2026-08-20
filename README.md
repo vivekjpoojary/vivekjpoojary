@@ -60,7 +60,7 @@ I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be Universi
 ### GitHub Stats
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   </a>
 </p>
 ---
