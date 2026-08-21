@@ -1,16 +1,27 @@
-<h1 align="center">Hi there, I'm Vivek J Poojary </h1>
-
+<h1 align="center">Hi, I'm Vivek J Poojary 👋</h1>
 <h3 align="center">Data Science & AI/ML Engineering Graduate</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=560&lines=Data+Science+%26+AI%2FML+Engineering;Shipping+RAG+systems+to+production%2C+not+just+notebooks;Open+to+entry-level+roles+%E2%80%94+remote+or+relocation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Data+Science+%26+AI%2FML+Engineering;Shipping+RAG+systems+to+production%2C+not+just+notebooks;Open+to+entry-level+roles+%E2%80%94+remote+or+relocation" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Mangalore,%20India-blue?style=flat-square" />
-  <img src="https://img.shields.io/badge/Education-BCA%20Graduate-6C63FF?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen?style=flat-square" />
+  <img src="https://img.shields.io/badge/📍_Location-Mangalore,%20India-blue?style=flat-square" />
+  <img src="https://img.shields.io/badge/🎓_Education-BCA%20Graduate-6C63FF?style=flat-square" />
+  <img src="https://img.shields.io/badge/💼_Status-Open%20to%20Work-brightgreen?style=flat-square" />
 </p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=your-github-username&style=flat-square&color=6C63FF" alt="Profile views" />
+</p>
+
+---
 
 ---
 
