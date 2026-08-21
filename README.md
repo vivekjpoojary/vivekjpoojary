@@ -24,7 +24,7 @@ I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be Universi
 - Currently pursuing an MCA (correspondence), with long-term interest in an MS in Data Science
 
 ---
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Languages**
 <p align="left">
