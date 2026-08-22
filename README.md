@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Vivek J Poojary 👋</h1>
+<h1 align="center">Hi, I'm Vivek J Poojary </h1>
 <h3 align="center">Data Science & AI/ML Engineering Graduate</h3>
 
 <p align="center">
