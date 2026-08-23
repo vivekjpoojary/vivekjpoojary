@@ -68,14 +68,69 @@ I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be Universi
 
 
 ## Featured Projects
+## Featured Projects
 
-| Project | Repo |
-|---|---|
-| **DocMind AI** — Production-deployed RAG platform for document intelligence. Supports PDF/DOCX/TXT ingestion, per-user FAISS vector search, and AI-powered Q&A with page-accurate citations. Secured with JWT authentication and validated by a full CI pipeline (33/33 tests passing via GitHub Actions).<br>`FastAPI` `React/TypeScript` `FAISS` `FastEmbed` `Groq LLM` | [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vivekjpoojary/docmind-ai) |
-| **PlayPoint** — Full-stack sports venue booking platform with JWT-based role access control across User, Manager, and Admin tiers. Features real-time slot booking with double-booking prevention and a scikit-learn model for peak-demand forecasting.<br>`React (Vite)` `Django REST Framework` `SQLite` | [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vivekjpoojary/PlayPoint) |
-| **SpaceX Launch Outcome Prediction** — Machine learning analysis predicting first-stage landing success for SpaceX launches. Benchmarked four classification models; a tuned Decision Tree achieved 83.3% accuracy. Includes geospatial visualization of launch sites via Folium.<br>`Python` `Pandas` `scikit-learn` `Folium` | [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success) |
-| **Funnel Drop-off Analysis** — Data analysis of a signup-to-checkout funnel to identify critical user drop-off points, isolating a single stage responsible for ~46% of total user loss.<br>`Python` `Pandas` | [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vivekjpoojary/funnel-dropoff-analysis) |
-| **Immortals — Martial Arts & Fitness Academy** — Official responsive website for a Mangaluru-based martial arts and fitness academy, showcasing programs, coaching staff, and branch schedules. Built as a static single-page site with CI-driven deployment to GitHub Pages.<br>`HTML` `CSS` `JavaScript` `GitHub Actions` `PWA` | [![View Source Code](https://img.shields.io/badge/View_Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vivekjpoojary/Immortals) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### DocMind AI
+Production-deployed RAG platform for document intelligence. Supports PDF/DOCX/TXT ingestion, per-user FAISS vector search, and AI-powered Q&A with page-accurate citations. Secured with JWT authentication and validated by a full CI pipeline (33/33 tests passing via GitHub Actions).
+
+`FastAPI` `React/TypeScript` `FAISS` `FastEmbed` `Groq LLM`
+
+[![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/docmind-ai)
+
+</td>
+<td width="50%" valign="top">
+
+### PlayPoint
+Full-stack sports venue booking platform with JWT-based role access control across User, Manager, and Admin tiers. Features real-time slot booking with double-booking prevention and a scikit-learn model for peak-demand forecasting.
+
+`React (Vite)` `Django REST Framework` `SQLite`
+
+[![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/PlayPoint)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### SpaceX Launch Outcome Prediction
+Machine learning analysis predicting first-stage landing success for SpaceX launches. Benchmarked four classification models; a tuned Decision Tree achieved 83.3% accuracy. Includes geospatial visualization of launch sites via Folium.
+
+`Python` `Pandas` `scikit-learn` `Folium`
+
+[![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success)
+
+</td>
+<td width="50%" valign="top">
+
+### Funnel Drop-off Analysis
+Data analysis of a signup-to-checkout funnel to identify critical user drop-off points, isolating a single stage responsible for ~46% of total user loss.
+
+`Python` `Pandas`
+
+[![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/funnel-dropoff-analysis)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### Immortals — Martial Arts & Fitness Academy
+Official responsive website for a Mangaluru-based martial arts and fitness academy, showcasing programs, coaching staff, and branch schedules. Built as a static single-page site with CI-driven deployment to GitHub Pages.
+
+`HTML` `CSS` `JavaScript` `GitHub Actions` `PWA`
+
+[![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/Immortals)
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
+</table>
 
 
 ### GitHub Stats
