@@ -69,13 +69,12 @@ I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be Universi
 
 ## Featured Projects
 
-| Project | Description | Tech Stack | Links |
-|---|---|---|---|
-| **DocMind AI** | Production-deployed RAG platform for document intelligence. Supports PDF/DOCX/TXT ingestion, per-user FAISS vector search, and AI-powered Q&A with page-accurate citations. Secured with JWT authentication and validated by a full CI pipeline (33/33 tests passing via GitHub Actions). | FastAPI · React/TypeScript · FAISS · FastEmbed · Groq LLM | [View Repo →](https://github.com/vivekjpoojary/docmind-ai) |
-| **PlayPoint** | Full-stack sports venue booking platform with JWT-based role access control across User, Manager, and Admin tiers. Features real-time slot booking with double-booking prevention and a scikit-learn model for peak-demand forecasting. | React (Vite) · Django REST Framework · SQLite | [View Repo →](https://github.com/vivekjpoojary/PlayPoint) |
-| **SpaceX Launch Outcome Prediction** | Machine learning analysis predicting first-stage landing success for SpaceX launches. Benchmarked four classification models; a tuned Decision Tree achieved 83.3% accuracy. Includes geospatial visualization of launch sites via Folium. | Python · Pandas · scikit-learn · Folium | [View Repo →](https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success) |
-| **Funnel Drop-off Analysis** | Data analysis of a signup-to-checkout funnel to identify critical user drop-off points, isolating a single stage responsible for ~46% of total user loss. | Python · Pandas | [View Repo →](https://github.com/vivekjpoojary/funnel-dropoff-analysis) |
-
+| Project | Links |
+|---|---|
+| **DocMind AI** — Production-deployed RAG platform for document intelligence. Supports PDF/DOCX/TXT ingestion, per-user FAISS vector search, and AI-powered Q&A with page-accurate citations. Secured with JWT authentication and validated by a full CI pipeline (33/33 tests passing via GitHub Actions).<br>`FastAPI` `React/TypeScript` `FAISS` `FastEmbed` `Groq LLM` | [🔗](https://github.com/vivekjpoojary/docmind-ai) |
+| **PlayPoint** — Full-stack sports venue booking platform with JWT-based role access control across User, Manager, and Admin tiers. Features real-time slot booking with double-booking prevention and a scikit-learn model for peak-demand forecasting.<br>`React (Vite)` `Django REST Framework` `SQLite` | [🔗](https://github.com/vivekjpoojary/PlayPoint) |
+| **SpaceX Launch Outcome Prediction** — Machine learning analysis predicting first-stage landing success for SpaceX launches. Benchmarked four classification models; a tuned Decision Tree achieved 83.3% accuracy. Includes geospatial visualization of launch sites via Folium.<br>`Python` `Pandas` `scikit-learn` `Folium` | [🔗](https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success) |
+| **Funnel Drop-off Analysis** — Data analysis of a signup-to-checkout funnel to identify critical user drop-off points, isolating a single stage responsible for ~46% of total user loss.<br>`Python` `Pandas` | [🔗](https://github.com/vivekjpoojary/funnel-dropoff-analysis) |
 
 ### GitHub Stats
 <p align="center">
