@@ -82,7 +82,7 @@ I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be Universi
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
   </a>
 </p>
----
+
 
 
 ### Connect with Me
