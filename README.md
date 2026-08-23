@@ -74,6 +74,20 @@ I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be Universi
 <tr>
 <td width="50%" valign="top">
 
+
+### Immortals — Martial Arts & Fitness Academy
+Official responsive website for a Mangaluru-based martial arts and fitness academy, showcasing programs, coaching staff, and branch schedules. Built as a static single-page site with CI-driven deployment to GitHub Pages.
+
+`HTML` `CSS` `JavaScript` `GitHub Actions` `PWA`
+
+[![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/Immortals)
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
+
 ### DocMind AI
 Production-deployed RAG platform for document intelligence. Supports PDF/DOCX/TXT ingestion, per-user FAISS vector search, and AI-powered Q&A with page-accurate citations. Secured with JWT authentication and validated by a full CI pipeline (33/33 tests passing via GitHub Actions).
 
@@ -118,18 +132,6 @@ Data analysis of a signup-to-checkout funnel to identify critical user drop-off 
 <tr>
 <td width="50%" valign="top">
 
-### Immortals — Martial Arts & Fitness Academy
-Official responsive website for a Mangaluru-based martial arts and fitness academy, showcasing programs, coaching staff, and branch schedules. Built as a static single-page site with CI-driven deployment to GitHub Pages.
-
-`HTML` `CSS` `JavaScript` `GitHub Actions` `PWA`
-
-[![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/Immortals)
-
-</td>
-<td width="50%" valign="top">
-
-</td>
-</tr>
 </table>
 
 
