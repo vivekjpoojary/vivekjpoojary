@@ -68,12 +68,10 @@ I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be Universi
 
 
 ## Featured Projects
-## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-
 
 ### Immortals — Martial Arts & Fitness Academy
 Official responsive website for a Mangaluru-based martial arts and fitness academy, showcasing programs, coaching staff, and branch schedules. Built as a static single-page site with CI-driven deployment to GitHub Pages.
@@ -85,9 +83,6 @@ Official responsive website for a Mangaluru-based martial arts and fitness acade
 </td>
 <td width="50%" valign="top">
 
-</td>
-</tr>
-
 ### DocMind AI
 Production-deployed RAG platform for document intelligence. Supports PDF/DOCX/TXT ingestion, per-user FAISS vector search, and AI-powered Q&A with page-accurate citations. Secured with JWT authentication and validated by a full CI pipeline (33/33 tests passing via GitHub Actions).
 
@@ -96,6 +91,8 @@ Production-deployed RAG platform for document intelligence. Supports PDF/DOCX/TX
 [![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/docmind-ai)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### PlayPoint
@@ -106,8 +103,6 @@ Full-stack sports venue booking platform with JWT-based role access control acro
 [![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/PlayPoint)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### SpaceX Launch Outcome Prediction
@@ -118,6 +113,8 @@ Machine learning analysis predicting first-stage landing success for SpaceX laun
 [![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### Funnel Drop-off Analysis
@@ -128,10 +125,10 @@ Data analysis of a signup-to-checkout funnel to identify critical user drop-off 
 [![View Source Code](https://img.shields.io/badge/View%20Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=181717)](https://github.com/vivekjpoojary/funnel-dropoff-analysis)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
+</td>
+</tr>
 </table>
 
 
