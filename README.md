@@ -22,16 +22,76 @@
 ---
 
 ---
+<!-- ===================== ABOUT ME : START ===================== -->
 
-### About Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6C63FF,3B82F6,0F172A&height=3&section=header" width="100%" alt="" />
 
-I'm a **2026 BCA graduate** (CGPA 8.08) from St. Aloysius (Deemed to be University), Mangaluru, specializing in **Data Science and AI/ML Engineering**, with working proficiency across the full-stack development lifecycle.
+<h2>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=2500&pause=1000&color=6C63FF&vCenter=true&width=300&height=45&lines=About+Me" alt="About Me" />
+</h2>
 
-- Experienced in building and deploying production-grade systems — including a retrieval-augmented generation (RAG) platform with CI/CD, automated testing, and live deployment — rather than stopping at notebook-level prototypes
-- IBM Data Science Professional Certificate holder; completed the Deloitte Technology Virtual Experience Program (Forage)
-- Seeking entry-level opportunities in Data Science, AI/ML Engineering, or Software Engineering — open to remote work and relocation
-- Currently pursuing an MCA (correspondence), with long-term interest in an MS in Data Science
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3000&pause=1200&color=3B82F6&vCenter=true&width=700&height=30&lines=Data+Science+%7C+AI%2FML+Engineering+%7C+Software+Development;Building+production-grade+systems%2C+not+just+notebooks" alt="Focus areas" />
 
+<br/>
+
+I'm a **Data Science and AI/ML Engineering** graduate with working proficiency across the full-stack development lifecycle. I hold a **BCA (2026) with a CGPA of 8.08** from St. Aloysius (Deemed to be University), Mangaluru, and I'm now pursuing a **Master of Computer Applications (MCA)** at Sahyadri College of Engineering & Management.
+
+I focus on taking ideas past the prototype stage. That includes a **retrieval-augmented generation (RAG) platform** built with **CI/CD, automated testing and live deployment**.
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🎓 Education</h4>
+      <img src="https://img.shields.io/badge/MCA-Pursuing-6C63FF?style=flat-square" alt="MCA" /><br/>
+      <b>Master of Computer Applications</b><br/>
+      Sahyadri College of Engineering & Management<br/><br/>
+      <img src="https://img.shields.io/badge/BCA-2026-3B82F6?style=flat-square" alt="BCA" />
+      <img src="https://img.shields.io/badge/CGPA-8.08-1E293B?style=flat-square" alt="CGPA 8.08" /><br/>
+      <b>Bachelor of Computer Applications</b><br/>
+      St. Aloysius (Deemed to be University), Mangaluru<br/>
+      Specialization: Data Science and AI/ML Engineering
+    </td>
+    <td width="50%" valign="top">
+      <h4>📜 Certifications & Experience</h4>
+      <img src="https://img.shields.io/badge/IBM-Data_Science_Professional_Certificate-6C63FF?style=flat-square&logo=ibm&logoColor=white" alt="IBM Data Science Professional Certificate" /><br/><br/>
+      <img src="https://img.shields.io/badge/Deloitte-Technology_Virtual_Experience_(Forage)-3B82F6?style=flat-square" alt="Deloitte Technology Virtual Experience Program" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🧠 Technical Focus</h4>
+      <img src="https://img.shields.io/badge/Data_Science-6C63FF?style=for-the-badge" alt="Data Science" />
+      <img src="https://img.shields.io/badge/AI_%2F_ML_Engineering-3B82F6?style=for-the-badge" alt="AI/ML Engineering" />
+      <img src="https://img.shields.io/badge/RAG_Systems-4F46E5?style=for-the-badge" alt="RAG Systems" />
+      <img src="https://img.shields.io/badge/Full--Stack_Development-1E293B?style=for-the-badge" alt="Full-Stack Development" />
+      <img src="https://img.shields.io/badge/CI%2FCD_%26_Testing-6C63FF?style=for-the-badge" alt="CI/CD and Testing" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎯 Career Goals</h4>
+      • Entry-level roles in <b>Data Science</b>, <b>AI/ML Engineering</b> or <b>Software Engineering</b><br/>
+      • Open to <b>remote work and relocation</b><br/>
+      • Long-term goal: an <b>MS in Data Science</b>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/vivekjpoojary/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:vivekjpoojary@gmail.com"><img src="https://img.shields.io/badge/vivekjpoojary%40gmail.com-6C63FF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=0F172A,3B82F6,6C63FF&height=3&section=footer" width="100%" alt="" />
+
+<!-- ===================== ABOUT ME : END ===================== -->
 ---
 ##  Tech Stack
 
