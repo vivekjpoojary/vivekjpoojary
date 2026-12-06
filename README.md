@@ -1,30 +1,42 @@
-<div align="center">
-  <img src="assets/hero.svg" width="100%" alt="Vivek J Poojary - Data Science, AI/ML Engineering, Software Development" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=0F0C29,302B63,4F46E5,3B82F6&section=header&text=Vivek%20J%20Poojary&fontSize=54&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Science%20%7C%20AI%2FML%20Engineering%20%7C%20Software%20Development&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Vivek J Poojary - Data Science, AI/ML Engineering, Software Development" />
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vivekjpoojary/"><b>LinkedIn</b></a> &nbsp;/&nbsp;
-  <a href="mailto:vivekjpoojary@gmail.com"><b>Email</b></a> &nbsp;/&nbsp;
-  <a href="https://vivekjpoojary.vercel.app"><b>Portfolio</b></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=818CF8&center=true&vCenter=true&width=720&height=40&lines=Data+Science+%26+AI%2FML+Engineering;Shipping+RAG+systems+to+production%2C+not+just+notebooks;Open+to+entry-level+roles+%E2%80%94+remote+or+relocation" alt="Typing animation" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-0B1230?style=flat-square&labelColor=0B1230&color=3B82F6" alt="Open to Work" />
-  <img src="https://img.shields.io/badge/Location-Mangalore%2C%20India-0B1230?style=flat-square&labelColor=0B1230&color=6366F1" alt="Location" />
-  <img src="https://img.shields.io/badge/Education-MCA%20(Pursuing)-0B1230?style=flat-square&labelColor=0B1230&color=7C3AED" alt="Education" />
+  <a href="https://www.linkedin.com/in/vivekjpoojary/"><img src="https://img.shields.io/badge/LinkedIn-vivekjpoojary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" /></a>
+  <a href="mailto:vivekjpoojary@gmail.com"><img src="https://img.shields.io/badge/Email-vivekjpoojary%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" /></a>
+  <a href="https://vivekjpoojary.vercel.app"><img src="https://img.shields.io/badge/Portfolio-vivekjpoojary.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" /></a>
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<p align="center">
+  <b>Mangalore, India</b> &nbsp;|&nbsp; MCA (Pursuing) &nbsp;|&nbsp; Open to Work
+</p>
 
-<img src="assets/h-about.svg" height="44" alt="About" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=3B82F6,6366F1,7C3AED" width="100%" alt="" />
 
-Data Science and AI/ML Engineering graduate with working proficiency across the full-stack development lifecycle. I build and deploy production-grade systems, including a retrieval-augmented generation (RAG) platform with CI/CD, automated testing and live deployment, rather than stopping at notebook-level prototypes.
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=A78BFA&center=true&vCenter=true&width=300&height=40&lines=About+Me" alt="About Me" />
+</h2>
 
-I am currently pursuing an **MCA** at Sahyadri College of Engineering & Management. I am seeking entry-level roles in **Data Science**, **AI/ML Engineering** or **Software Engineering**, and I am open to remote work and relocation. My long-term goal is an **MS in Data Science**.
+<p align="center">
+  Data Science and AI/ML Engineering graduate with working proficiency across the full-stack development lifecycle.<br/>
+  I build and deploy production-grade systems, including a retrieval-augmented generation (RAG) platform<br/>
+  with CI/CD, automated testing and live deployment, rather than stopping at notebook-level prototypes.
+</p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<p align="center">
+  Currently pursuing an <b>MCA</b> at Sahyadri College of Engineering &amp; Management.<br/>
+  Seeking entry-level roles in <b>Data Science</b>, <b>AI/ML Engineering</b> or <b>Software Engineering</b>, open to remote work and relocation.<br/>
+  Long-term goal: an <b>MS in Data Science</b>.
+</p>
 
-<img src="assets/h-education.svg" height="44" alt="Education" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=7C3AED,6366F1,3B82F6" width="100%" alt="" />
+
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=A78BFA&center=true&vCenter=true&width=300&height=40&lines=Education" alt="Education" />
+</h2>
 
 <table width="100%">
   <tr>
@@ -44,7 +56,9 @@ I am currently pursuing an **MCA** at Sahyadri College of Engineering & Manageme
   </tr>
 </table>
 
-<img src="assets/h-certs.svg" height="44" alt="Certifications" />
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=A78BFA&center=true&vCenter=true&width=360&height=40&lines=Certifications" alt="Certifications" />
+</h2>
 
 <table width="100%">
   <tr>
@@ -59,9 +73,15 @@ I am currently pursuing an **MCA** at Sahyadri College of Engineering & Manageme
   </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=3B82F6,6366F1,7C3AED" width="100%" alt="" />
 
-<img src="assets/h-skills.svg" height="44" alt="Technical Skills" />
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=A78BFA&center=true&vCenter=true&width=360&height=40&lines=Technical+Skills" alt="Technical Skills" />
+</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,ts,js,postgres,react,fastapi,django,tailwind,sklearn,pandas,numpy,git,githubactions&theme=dark&perline=7" alt="Technology icons" />
+</p>
 
 <table width="100%">
   <tr>
@@ -82,9 +102,11 @@ I am currently pursuing an **MCA** at Sahyadri College of Engineering & Manageme
   </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=7C3AED,6366F1,3B82F6" width="100%" alt="" />
 
-<img src="assets/h-projects.svg" height="44" alt="Featured Projects" />
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=A78BFA&center=true&vCenter=true&width=400&height=40&lines=Featured+Projects" alt="Featured Projects" />
+</h2>
 
 <table width="100%">
   <tr>
@@ -125,9 +147,11 @@ I am currently pursuing an **MCA** at Sahyadri College of Engineering & Manageme
   </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=3B82F6,6366F1,7C3AED" width="100%" alt="" />
 
-<img src="assets/h-stats.svg" height="44" alt="GitHub Statistics" />
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=A78BFA&center=true&vCenter=true&width=400&height=40&lines=GitHub+Statistics" alt="GitHub Statistics" />
+</h2>
 
 <p align="center">
   <a href="https://git.io/streak-stats">
@@ -145,16 +169,19 @@ I am currently pursuing an **MCA** at Sahyadri College of Engineering & Manageme
 </p>
 
 <p align="center">
-  <sub>Statistics cards are served by third-party services. If one does not load, view the live data on
-  <a href="https://github.com/vivekjpoojary?tab=repositories">my repositories</a> and
-  <a href="https://github.com/vivekjpoojary">contribution graph</a>.</sub>
+  <sub>Statistics cards come from third-party services. If one does not load, see
+  <a href="https://github.com/vivekjpoojary?tab=repositories">my repositories</a> for live data.</sub>
 </p>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=gradient&customColorList=7C3AED,6366F1,3B82F6" width="100%" alt="" />
 
-<img src="assets/h-contact.svg" height="44" alt="Get in Touch" />
+<h2 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=A78BFA&center=true&vCenter=true&width=360&height=40&lines=Get+in+Touch" alt="Get in Touch" />
+</h2>
 
-Open to entry-level opportunities in Data Science, AI/ML Engineering and Software Development.
+<p align="center">
+  Open to entry-level opportunities in Data Science, AI/ML Engineering and Software Development.
+</p>
 
 <table width="100%">
   <tr>
@@ -175,4 +202,4 @@ Open to entry-level opportunities in Data Science, AI/ML Engineering and Softwar
   <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Profile%20Views&color=6366F1&style=flat" alt="Profile views" />
 </p>
 
-<img src="assets/footer.svg" width="100%" alt="Thank you for visiting" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=0F0C29,302B63,4F46E5,3B82F6&section=footer&text=Thank%20you%20for%20visiting&fontSize=18&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" width="100%" alt="Thank you for visiting" />
