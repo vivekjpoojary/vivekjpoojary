@@ -1,7 +1,7 @@
 <img
   src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0F172A&section=header&text=Vivek%20J%20Poojary&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Science%20%7C%20Artificial%20Intelligence%20%7C%20Software%20Engineering&descSize=16&descAlignY=58&animation=fadeIn"
   width="100%"
- 
+  alt="Vivek J Poojary | Data Science, Artificial Intelligence and Software Engineering"
 />
 
 <p align="center">
