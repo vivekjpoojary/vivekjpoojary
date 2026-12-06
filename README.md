@@ -1,42 +1,30 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=gradient&customColorList=0F0C29,302B63,6366F1,3B82F6&section=header&text=Vivek%20J%20Poojary&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Science%20%7C%20AI%2FML%20Engineering%20%7C%20Software%20Development&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Vivek J Poojary - Data Science, AI/ML Engineering, Software Development" />
+<div align="center">
+  <img src="assets/hero.svg" width="100%" alt="Vivek J Poojary - Data Science, AI/ML Engineering, Software Development" />
+</div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=8B5CF6&center=true&vCenter=true&width=700&height=40&lines=Data+Science+%26+AI%2FML+Engineering;Shipping+RAG+systems+to+production%2C+not+just+notebooks;Open+to+entry-level+roles+%E2%80%94+remote+or+relocation" alt="Typing animation" />
+  <a href="https://www.linkedin.com/in/vivekjpoojary/"><b>LinkedIn</b></a> &nbsp;/&nbsp;
+  <a href="mailto:vivekjpoojary@gmail.com"><b>Email</b></a> &nbsp;/&nbsp;
+  <a href="https://vivekjpoojary.vercel.app"><b>Portfolio</b></a>
 </p>
 
 <p align="center">
-  <b>Mangalore, India</b> &nbsp;|&nbsp; MCA (Pursuing) &nbsp;|&nbsp; Open to Work
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Work-0B1230?style=flat-square&labelColor=0B1230&color=3B82F6" alt="Open to Work" />
+  <img src="https://img.shields.io/badge/Location-Mangalore%2C%20India-0B1230?style=flat-square&labelColor=0B1230&color=6366F1" alt="Location" />
+  <img src="https://img.shields.io/badge/Education-MCA%20(Pursuing)-0B1230?style=flat-square&labelColor=0B1230&color=7C3AED" alt="Education" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/vivekjpoojary/">LinkedIn</a> &nbsp;/&nbsp;
-  <a href="mailto:vivekjpoojary@gmail.com">Email</a> &nbsp;/&nbsp;
-  <a href="https://vivekjpoojary.vercel.app">Portfolio</a>
-</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=7C3AED,6366F1,3B82F6" width="100%" alt="" />
+<img src="assets/h-about.svg" height="44" alt="About" />
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=300&height=40&lines=About+Me" alt="About Me" />
-</h2>
+Data Science and AI/ML Engineering graduate with working proficiency across the full-stack development lifecycle. I build and deploy production-grade systems, including a retrieval-augmented generation (RAG) platform with CI/CD, automated testing and live deployment, rather than stopping at notebook-level prototypes.
 
-<p align="center">
-  Data Science and AI/ML Engineering graduate with working proficiency across the full-stack development lifecycle.<br/>
-  I build and deploy production-grade systems, including a retrieval-augmented generation (RAG) platform<br/>
-  with CI/CD, automated testing and live deployment, rather than stopping at notebook-level prototypes.
-</p>
+I am currently pursuing an **MCA** at Sahyadri College of Engineering & Management. I am seeking entry-level roles in **Data Science**, **AI/ML Engineering** or **Software Engineering**, and I am open to remote work and relocation. My long-term goal is an **MS in Data Science**.
 
-<p align="center">
-  Currently pursuing an <b>MCA</b> at Sahyadri College of Engineering &amp; Management.<br/>
-  Seeking entry-level roles in <b>Data Science</b>, <b>AI/ML Engineering</b> or <b>Software Engineering</b>, open to remote work and relocation.<br/>
-  Long-term goal: an <b>MS in Data Science</b>.
-</p>
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=3B82F6,6366F1,7C3AED" width="100%" alt="" />
-
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=300&height=40&lines=Education" alt="Education" />
-</h2>
+<img src="assets/h-education.svg" height="44" alt="Education" />
 
 <table width="100%">
   <tr>
@@ -56,59 +44,47 @@
   </tr>
 </table>
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=360&height=40&lines=Certifications" alt="Certifications" />
-</h2>
+<img src="assets/h-certs.svg" height="44" alt="Certifications" />
 
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
       <sub><b>IBM</b></sub>
       <h3>Data Science Professional Certificate</h3>
-      <p>Professional certification covering the data science toolkit and workflow.</p>
     </td>
     <td width="50%" valign="top">
       <sub><b>DELOITTE / FORAGE</b></sub>
       <h3>Technology Virtual Experience Program</h3>
-      <p>Completed the Deloitte Technology Virtual Experience Program on Forage.</p>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=7C3AED,6366F1,3B82F6" width="100%" alt="" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=360&height=40&lines=Technical+Skills" alt="Technical Skills" />
-</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,ts,js,postgres,react,fastapi,django,tailwind,sklearn,pandas,numpy,git,githubactions&theme=dark&perline=7" alt="Technology icons" />
-</p>
+<img src="assets/h-skills.svg" height="44" alt="Technical Skills" />
 
 <table width="100%">
   <tr>
-    <td width="25%" valign="top"><b>Languages</b></td>
+    <td width="28%" valign="top"><b>Languages</b></td>
     <td valign="top"><code>Python</code> <code>Java</code> <code>TypeScript</code> <code>JavaScript</code> <code>SQL</code></td>
   </tr>
   <tr>
-    <td width="25%" valign="top"><b>Frameworks &amp; Libraries</b></td>
+    <td valign="top"><b>Frameworks &amp; Libraries</b></td>
     <td valign="top"><code>React</code> <code>FastAPI</code> <code>Django</code> <code>TailwindCSS</code></td>
   </tr>
   <tr>
-    <td width="25%" valign="top"><b>Data &amp; Machine Learning</b></td>
+    <td valign="top"><b>Data &amp; Machine Learning</b></td>
     <td valign="top"><code>scikit-learn</code> <code>Pandas</code> <code>NumPy</code> <code>FAISS</code></td>
   </tr>
   <tr>
-    <td width="25%" valign="top"><b>Tools &amp; DevOps</b></td>
+    <td valign="top"><b>Tools &amp; DevOps</b></td>
     <td valign="top"><code>Git</code> <code>GitHub Actions</code></td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=3B82F6,6366F1,7C3AED" width="100%" alt="" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=360&height=40&lines=Featured+Projects" alt="Featured Projects" />
-</h2>
+<img src="assets/h-projects.svg" height="44" alt="Featured Projects" />
 
 <table width="100%">
   <tr>
@@ -149,51 +125,54 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=7C3AED,6366F1,3B82F6" width="100%" alt="" />
+<img src="assets/divider.svg" width="100%" alt="" />
 
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=360&height=40&lines=GitHub+Statistics" alt="GitHub Statistics" />
-</h2>
+<img src="assets/h-stats.svg" height="44" alt="GitHub Statistics" />
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
   </a>
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vivekjpoojary&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekjpoojary&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=vivekjpoojary&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekjpoojary&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekjpoojary&bg_color=0D1117&color=A78BFA&line=6366F1&point=FFFFFF&area=true&area_color=6366F1&hide_border=true" alt="Contribution Activity Graph" width="100%" />
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=3B82F6,6366F1,7C3AED" width="100%" alt="" />
-
-<h2 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2500&pause=1500&color=8B5CF6&center=true&vCenter=true&width=360&height=40&lines=Get+in+Touch" alt="Get in Touch" />
-</h2>
-
-<p align="center">
-  Open to entry-level opportunities in Data Science, AI/ML Engineering and Software Development.
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekjpoojary&bg_color=0D1117&color=A78BFA&line=6366F1&point=FFFFFF&area=true&area_color=6366F1&hide_border=true" alt="Contribution activity graph" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/vivekjpoojary/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-vivekjpoojary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
-  </a>
-  <a href="mailto:vivekjpoojary@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vivekjpoojary%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
-  </a>
-  <a href="https://vivekjpoojary.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-vivekjpoojary.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
-  </a>
+  <sub>Statistics cards are served by third-party services. If one does not load, view the live data on
+  <a href="https://github.com/vivekjpoojary?tab=repositories">my repositories</a> and
+  <a href="https://github.com/vivekjpoojary">contribution graph</a>.</sub>
 </p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h-contact.svg" height="44" alt="Get in Touch" />
+
+Open to entry-level opportunities in Data Science, AI/ML Engineering and Software Development.
+
+<table width="100%">
+  <tr>
+    <td width="28%"><b>LinkedIn</b></td>
+    <td><a href="https://www.linkedin.com/in/vivekjpoojary/">linkedin.com/in/vivekjpoojary</a></td>
+  </tr>
+  <tr>
+    <td><b>Email</b></td>
+    <td><a href="mailto:vivekjpoojary@gmail.com">vivekjpoojary@gmail.com</a></td>
+  </tr>
+  <tr>
+    <td><b>Portfolio</b></td>
+    <td><a href="https://vivekjpoojary.vercel.app">vivekjpoojary.vercel.app</a></td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Profile%20Views&color=6C63FF&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Profile%20Views&color=6366F1&style=flat" alt="Profile views" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=0F0C29,302B63,6366F1,3B82F6&section=footer&text=Thank%20you%20for%20visiting&fontSize=18&fontColor=FFFFFF&fontAlignY=65&animation=fadeIn" width="100%" alt="Thank you for visiting" />
+<img src="assets/footer.svg" width="100%" alt="Thank you for visiting" />
