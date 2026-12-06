@@ -1,4 +1,8 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=gradient&customColorList=0F0C29,302B63,4F46E5,3B82F6&section=header&text=Vivek%20J%20Poojary&fontSize=54&fontColor=FFFFFF&fontAlignY=40&desc=Data%20Science%20%7C%20AI%2FML%20Engineering%20%7C%20Software%20Development&descSize=18&descAlignY=60&animation=fadeIn" width="100%" alt="Vivek J Poojary - Data Science, AI/ML Engineering, Software Development" />
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0F172A&section=header&text=Vivek%20J%20Poojary&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Data%20Science%20%7C%20Artificial%20Intelligence%20%7C%20Software%20Engineering&descSize=16&descAlignY=58&animation=fadeIn"
+  width="100%"
+  alt="Vivek J Poojary | Data Science, Artificial Intelligence and Software Engineering"
+/>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1200&color=818CF8&center=true&vCenter=true&width=720&height=40&lines=Data+Science+%26+AI%2FML+Engineering;Shipping+RAG+systems+to+production%2C+not+just+notebooks;Open+to+entry-level+roles+%E2%80%94+remote+or+relocation" alt="Typing animation" />
