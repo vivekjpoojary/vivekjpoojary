@@ -1,16 +1,16 @@
 <!-- Hero: Dark Theme + Electric Blue / Cyan Accent (#0EA5E9) + Animated Wave -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=0B0F19,0F172A,0C2340,1D4ED8,0EA5E9&section=header&text=Vivek%20J%20Poojary&fontSize=50&fontColor=F8FAFC&fontAlignY=36&desc=Data%20Science%20%7C%20AI%2FML%20Engineering%20%7C%20Full-Stack%20Development&descSize=16&descAlignY=56&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=0B0F19,0F172A,0C2340,1D4ED8,0EA5E9&section=header&text=Vivek%20J%20Poojary&fontSize=50&fontColor=F8FAFC&fontAlignY=36&desc=MCA%20Candidate%20%C2%B7%20Sahyadri%20College%20of%20Engineering%20%26%20Management&descSize=16&descAlignY=56&animation=fadeIn"
     width="100%"
-    alt="Vivek J Poojary — Data Science, AI/ML Engineering & Full-Stack Development"
+    alt="Vivek J Poojary — MCA Candidate at Sahyadri College of Engineering & Management"
   />
 </p>
 
 <!-- Animated Hero Tagline -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Shipping+production+RAG+%26+AI+systems%2C+not+just+notebooks;Full-stack+ML+engineering+with+CI%2FCD+%26+automated+testing;Open+to+entry-level+DS%2C+AI%2FML+%26+SWE+roles+(Remote+%2F+Relocation)"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=780&height=36&lines=Building+production+AI+systems%2C+RAG+pipelines+%26+full-stack+apps;NASSCOM+AI+%26+ML+Gold+(92%25)+%C2%B7+IBM+Certified+Practitioner;Open+to+Data+Science%2C+Analytics%2C+AI%2FML+%26+IT+Consulting+roles"
     alt="Animated engineering focus"
   />
 </p>
@@ -35,28 +35,28 @@
 
 ## About
 
-<!-- Asymmetric Bento Grid (62% Summary / 38% Engineering Snapshot) -->
+<!-- Asymmetric Bento Grid (60% Summary / 40% Engineering Snapshot) -->
 <table width="100%">
   <tr>
-    <td width="62%" valign="top">
+    <td width="60%" valign="top">
       <sup><b>PROFILE SUMMARY</b></sup>
-      <h3>Engineering AI &amp; Full-Stack Systems for Production</h3>
+      <h3>Applied AI, Data Engineering &amp; Full-Stack Delivery</h3>
       <p>
-        MCA candidate and Data Science &amp; AI/ML Engineering graduate with working proficiency across the full software development lifecycle. I design, build, and deploy <b>production-grade RAG platforms, predictive ML pipelines, and full-stack web applications</b>—backed by automated <code>pytest</code> suites, CI/CD workflows, and live deployments rather than stopping at notebook prototypes.
+        Master of Computer Applications (MCA) candidate at <b>Sahyadri College of Engineering &amp; Management</b> and BCA graduate (<b>8.08 CGPA</b>, St. Aloysius University) specializing in Data Science and AI/ML Engineering. I architect and deploy end-to-end <b>retrieval-augmented generation (RAG) platforms, predictive machine learning models, and full-stack web systems</b> backed by automated <code>pytest</code> suites and CI/CD pipelines.
       </p>
       <p>
-        Seeking entry-level roles in <b>Data Science</b>, <b>AI/ML Engineering</b>, or <b>Software Engineering</b> (open to remote work and relocation), with a long-term goal of pursuing an <b>MS in Data Science</b>.
+        Seeking entry-level roles across <b>Data Science, Data Analytics, AI/ML Engineering, IT Consulting, and Software Development</b> (open to remote work and relocation), with a long-term goal of pursuing an <b>MS in Data Science</b>.
       </p>
     </td>
-    <td width="38%" valign="top">
-      <sup><b>SNAPSHOT</b></sup>
-      <h3>Current Focus</h3>
+    <td width="40%" valign="top">
+      <sup><b>AT A GLANCE</b></sup>
+      <h3>Credentials &amp; Focus</h3>
       <p>
-        <b>Degree:</b> MCA (Pursuing)<br/>
-        <b>Base:</b> Mangalore, India<br/>
-        <b>Status:</b> Open to Entry-Level Roles<br/>
-        <b>Primary Stack:</b> Python · FastAPI · React · FAISS<br/>
-        <b>Goal:</b> MS in Data Science
+        <b>Education:</b> MCA @ Sahyadri College (Pursuing)<br/>
+        <b>Recognition:</b> NASSCOM AI &amp; ML Gold (92%)<br/>
+        <b>Certification:</b> IBM Data Science Practitioner<br/>
+        <b>Core Stack:</b> Python · FastAPI · React · FAISS<br/>
+        <b>Location:</b> Mangalore, India (Remote / Relocation)
       </p>
       <p>
         <img src="https://img.shields.io/badge/Status-Open_to_Work-0EA5E9?style=flat-square&logo=githubactions&logoColor=white&labelColor=0D1117" alt="Open to Work" />
@@ -195,10 +195,10 @@
 
 ## Education, Experience &amp; Certifications
 
-<!-- Structured Timeline Bento -->
+<!-- Structured Timeline & Certifications Bento -->
 <table width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="42%" valign="top">
       <sup><b>ACADEMIC TIMELINE</b></sup>
       <h4>Master of Computer Applications (MCA)</h4>
       <p>
@@ -210,19 +210,40 @@
       <p>
         <b>St. Aloysius (Deemed to be University), Mangaluru</b><br/>
         <code>2026</code> · <code>CGPA 8.08 / 10</code><br/>
-        Specialization in Data Science and AI/ML Engineering
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <sup><b>CERTIFICATIONS &amp; VIRTUAL EXPERIENCE</b></sup>
-      <h4>IBM Data Science Professional Certificate</h4>
-      <p>
-        <b>IBM</b> · 10-course specialization covering Python, SQL, data visualization, machine learning, and an applied data science capstone.
+        Specialization: Data Science &amp; AI/ML Engineering
       </p>
       <br/>
+      <sup><b>VIRTUAL EXPERIENCE</b></sup>
       <h4>Technology Virtual Experience Program</h4>
       <p>
         <b>Deloitte / Forage</b> · Practical software engineering and technology consulting simulation.
+      </p>
+    </td>
+    <td width="58%" valign="top">
+      <sup><b>LICENSES &amp; CERTIFICATIONS</b></sup>
+      <h4>Certificate Program in AI &amp; ML</h4>
+      <p>
+        <b>NASSCOM IT-ITeS Sector Skills Council</b> · <code>Gold Category (92% Score)</code><br/>
+        Applied Artificial Intelligence and Machine Learning certification.
+      </p>
+      <br/>
+      <h4>IBM Data Science Professional Certificate</h4>
+      <p>
+        <b>IBM</b> · <code>10-Course Specialization</code><br/>
+        Python, SQL, data visualization, machine learning, and applied capstone.
+      </p>
+      <br/>
+      <h4>Introduction to Generative AI Studio (Google Cloud)</h4>
+      <p>
+        <b>Simplilearn SkillUp</b> · Generative AI workflows on Google Cloud ·
+        <a href="https://lnkd.in/gdx9_GME">
+          <img src="https://img.shields.io/badge/Verify-Certificate-0EA5E9?style=flat-square&labelColor=0D1117" alt="Verify Google Cloud Generative AI Studio Certificate" />
+        </a>
+      </p>
+      <br/>
+      <h4>Data Formats for Data Engineering and AI</h4>
+      <p>
+        <b>Edvane</b> · Structured and unstructured data format fundamentals for data engineering and AI pipelines.
       </p>
     </td>
   </tr>
@@ -252,7 +273,7 @@
 ## Contact
 
 <p align="center">
-  Open to entry-level opportunities in <b>Data Science</b>, <b>AI/ML Engineering</b>, and <b>Software Engineering</b> (remote or relocation).
+  Open to entry-level opportunities in <b>Data Science</b>, <b>Data Analytics</b>, <b>AI/ML Engineering</b>, <b>IT Consulting</b>, and <b>Software Engineering</b> (remote or relocation).
 </p>
 
 <p align="center">
