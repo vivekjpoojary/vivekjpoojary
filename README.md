@@ -1,16 +1,16 @@
 <!-- Hero: Dark Theme + Electric Blue / Cyan Accent (#0EA5E9) + Animated Wave -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=0B0F19,0F172A,0C2340,1D4ED8,0EA5E9&section=header&text=Vivek%20J%20Poojary&fontSize=50&fontColor=F8FAFC&fontAlignY=36&desc=MCA%20Candidate%20%C2%B7%20Sahyadri%20College%20of%20Engineering%20%26%20Management&descSize=16&descAlignY=56&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B0F19,50:0F172A,100:0EA5E9&section=header&text=Vivek%20J%20Poojary&fontSize=50&fontColor=F8FAFC&fontAlignY=36&desc=MCA%20Candidate%20%7C%20Sahyadri%20College%20of%20Engineering%20and%20Management&descSize=16&descAlignY=56&animation=fadeIn"
     width="100%"
-    alt="Vivek J Poojary — MCA Candidate at Sahyadri College of Engineering & Management"
+    alt="Vivek J Poojary — MCA Candidate at Sahyadri College of Engineering and Management"
   />
 </p>
 
 <!-- Animated Hero Tagline -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=780&height=36&lines=Building+production+AI+systems%2C+RAG+pipelines+%26+full-stack+apps;NASSCOM+AI+%26+ML+Gold+(92%25)+%C2%B7+IBM+Certified+Practitioner;Open+to+Data+Science%2C+Analytics%2C+AI%2FML+%26+IT+Consulting+roles"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=800&height=36&lines=Building+production+AI%2C+RAG+pipelines+%26+full-stack+apps;NASSCOM+AI+%26+ML+Gold+(92%25)+%7C+IBM+Certified+Practitioner;Open+to+Data+Science%2C+Analytics%2C+AI%2FML+%26+IT+Consulting"
     alt="Animated engineering focus"
   />
 </p>
@@ -31,7 +31,7 @@
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:0EA5E9,100:0D1117" width="100%" alt="" />
 
 ## About
 
@@ -65,7 +65,7 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:0EA5E9,100:0D1117" width="100%" alt="" />
 
 ## Skills
 
@@ -105,7 +105,7 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:0EA5E9,100:0D1117" width="100%" alt="" />
 
 ## Featured Projects
 
@@ -191,7 +191,7 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:0EA5E9,100:0D1117" width="100%" alt="" />
 
 ## Education, Experience &amp; Certifications
 
@@ -249,26 +249,26 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:0EA5E9,100:0D1117" width="100%" alt="" />
 
 ## GitHub Activity &amp; Metrics
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=38BDF8&currStreakLabel=7DD3FC" alt="GitHub contribution streak" />
+    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=38BDF8&currStreakNum=38BDF8&currStreakLabel=7DD3FC&sideNums=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub contribution streak" />
   </a>
 </p>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=vivekjpoojary&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1" alt="GitHub stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekjpoojary&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Most used languages" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=vivekjpoojary&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1" alt="GitHub stats" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vivekjpoojary&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekjpoojary&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=7DD3FC&area=true&area_color=0EA5E9&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivekjpoojary&theme=tokyonight" alt="GitHub contribution activity summary" width="100%" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:0EA5E9,100:0D1117" width="100%" alt="" />
 
 ## Contact
 
@@ -298,7 +298,7 @@
 
 <!-- Animated Gradient Footer -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&height=115&color=gradient&customColorList=0B0F19,0F172A,1E3A8A,0EA5E9&section=footer&text=Thank%20you%20for%20visiting&fontSize=18&fontColor=F8FAFC&fontAlignY=65&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&height=115&color=0:0B0F19,50:1E3A8A,100:0EA5E9&section=footer&text=Thank%20you%20for%20visiting&fontSize=18&fontColor=F8FAFC&fontAlignY=65&animation=fadeIn"
   width="100%"
   alt="Thank you for visiting"
 />
