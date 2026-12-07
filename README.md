@@ -10,7 +10,7 @@
 <!-- Animated Hero Tagline -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=800&height=36&lines=Building+production+AI%2C+RAG+pipelines+%26+full-stack+apps;NASSCOM+AI+%26+ML+Gold+(92%25)+%7C+IBM+Certified+Practitioner;Open+to+Data+Science%2C+Analytics%2C+AI%2FML+%26+IT+Consulting"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=800&height=36&lines=Building+production+AI%2C+RAG+pipelines+%26+full-stack+apps;NASSCOM+AI+%26+ML+Gold+(92%25)+%7C+IBM+Certified+Practitioner;Open+to+Data+Science+%26+Software+Engineering+roles"
     alt="Animated engineering focus"
   />
 </p>
@@ -35,32 +35,26 @@
 
 ## About
 
-<!-- Asymmetric Bento Grid (60% Summary / 40% Engineering Snapshot) -->
+<!-- Asymmetric Bento Grid (60% Summary / 40% Animated Developer Visual) -->
 <table width="100%">
   <tr>
     <td width="60%" valign="top">
       <sup><b>PROFILE SUMMARY</b></sup>
-      <h3>Applied AI, Data Engineering &amp; Full-Stack Delivery</h3>
       <p>
-        Master of Computer Applications (MCA) candidate at <b>Sahyadri College of Engineering &amp; Management</b> and BCA graduate (<b>8.08 CGPA</b>, St. Aloysius University) specializing in Data Science and AI/ML Engineering. I architect and deploy end-to-end <b>retrieval-augmented generation (RAG) platforms, predictive machine learning models, and full-stack web systems</b> backed by automated <code>pytest</code> suites and CI/CD pipelines.
+        Master of Computer Applications (MCA) candidate at <b>Sahyadri College of Engineering &amp; Management</b> and BCA graduate (<b>8.08 CGPA</b>, St. Aloysius University) with a specialization in Data Science and AI/ML Engineering. I architect and deploy end-to-end <b>retrieval-augmented generation (RAG) platforms, predictive machine learning models, and full-stack web systems</b> backed by automated <code>pytest</code> suites and CI/CD pipelines.
       </p>
       <p>
-        Seeking entry-level roles across <b>Data Science, Data Analytics, AI/ML Engineering, IT Consulting, and Software Development</b> (open to remote work and relocation), with a long-term goal of pursuing an <b>MS in Data Science</b>.
+        <b>Education:</b> MCA @ Sahyadri College (Pursuing) · BCA 8.08 CGPA<br/>
+        <b>Highlights:</b> NASSCOM AI &amp; ML Gold (92%) · IBM Data Science Certified<br/>
+        <b>Location:</b> Mangalore, India (Remote / Relocation)<br/>
+        <b>Open To:</b> Entry-level <b>Data Science</b> and <b>Software Engineering</b> roles
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Open_To-Data_Science_%7C_Software_Engineering-0EA5E9?style=flat-square&logo=githubactions&logoColor=white&labelColor=0D1117" alt="Open to Data Science and Software Engineering" />
       </p>
     </td>
-    <td width="40%" valign="top">
-      <sup><b>AT A GLANCE</b></sup>
-      <h3>Credentials &amp; Focus</h3>
-      <p>
-        <b>Education:</b> MCA @ Sahyadri College (Pursuing)<br/>
-        <b>Recognition:</b> NASSCOM AI &amp; ML Gold (92%)<br/>
-        <b>Certification:</b> IBM Data Science Practitioner<br/>
-        <b>Core Stack:</b> Python · FastAPI · React · FAISS<br/>
-        <b>Location:</b> Mangalore, India (Remote / Relocation)
-      </p>
-      <p>
-        <img src="https://img.shields.io/badge/Status-Open_to_Work-0EA5E9?style=flat-square&logo=githubactions&logoColor=white&labelColor=0D1117" alt="Open to Work" />
-      </p>
+    <td width="40%" align="center" valign="middle">
+      <img src="https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif" width="230" alt="Animated developer coding on laptop" />
     </td>
   </tr>
 </table>
@@ -70,7 +64,16 @@
 ## Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,ts,js,postgres,mysql,react,fastapi,django,tailwind,sklearn,pandas,numpy,git,githubactions&theme=dark&perline=8" alt="Technical Stack SVG Icons" />
+  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" height="44" alt="Python" />&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" height="44" alt="React" />&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" height="44" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" height="44" alt="Git" />&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" height="44" alt="VS Code" />&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" height="44" alt="GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,ts,js,postgres,mysql,react,fastapi,django,tailwind,sklearn,git,githubactions&theme=dark&perline=13" alt="Technical Stack SVG Icons" />
 </p>
 
 <!-- Grouped Bento Skill Matrix -->
@@ -268,12 +271,17 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivekjpoojary&theme=tokyonight" alt="GitHub contribution activity summary" width="100%" />
 </p>
 
+<p align="center">
+  <sup><b>CONTRIBUTION ACTIVITY</b></sup><br/>
+  <img src="https://ghchart.rshah.org/0EA5E9/vivekjpoojary" alt="GitHub contribution dots chart" width="100%" />
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:0EA5E9,100:0D1117" width="100%" alt="" />
 
 ## Contact
 
 <p align="center">
-  Open to entry-level opportunities in <b>Data Science</b>, <b>Data Analytics</b>, <b>AI/ML Engineering</b>, <b>IT Consulting</b>, and <b>Software Engineering</b> (remote or relocation).
+  Open to entry-level opportunities in <b>Data Science</b> and <b>Software Engineering</b> (remote or relocation).
 </p>
 
 <p align="center">
