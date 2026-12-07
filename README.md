@@ -29,6 +29,7 @@
   <a href="mailto:vivekjpoojary@gmail.com">
     <img src="https://img.shields.io/badge/Email-Get_in_Touch-3B82F6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile views" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0D1117,50:0EA5E9,100:0D1117" width="100%" alt="" />
@@ -297,7 +298,6 @@
   <a href="https://github.com/vivekjpoojary">
     <img src="https://img.shields.io/badge/GitHub-vivekjpoojary-3B82F6?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Views&color=1D4ED8&style=for-the-badge&labelColor=0D1117" alt="Profile views" />
 </p>
 
 <p align="center">
