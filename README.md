@@ -1,7 +1,7 @@
-<!-- Hero: Dark Theme + Single Indigo Accent (#6366F1) + Animated Wave -->
+<!-- Hero: Dark Theme + Electric Blue / Cyan Accent (#0EA5E9) + Animated Wave -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=0B0F19,111827,1E1B4B,312E81,6366F1&section=header&text=Vivek%20J%20Poojary&fontSize=50&fontColor=F8FAFC&fontAlignY=36&desc=Data%20Science%20%7C%20AI%2FML%20Engineering%20%7C%20Full-Stack%20Development&descSize=16&descAlignY=56&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=0B0F19,0F172A,0C2340,1D4ED8,0EA5E9&section=header&text=Vivek%20J%20Poojary&fontSize=50&fontColor=F8FAFC&fontAlignY=36&desc=Data%20Science%20%7C%20AI%2FML%20Engineering%20%7C%20Full-Stack%20Development&descSize=16&descAlignY=56&animation=fadeIn"
     width="100%"
     alt="Vivek J Poojary — Data Science, AI/ML Engineering & Full-Stack Development"
   />
@@ -10,28 +10,28 @@
 <!-- Animated Hero Tagline -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=818CF8&center=true&vCenter=true&width=760&height=36&lines=Shipping+production+RAG+%26+AI+systems%2C+not+just+notebooks;Full-stack+ML+engineering+with+CI%2FCD+%26+automated+testing;Open+to+entry-level+DS%2C+AI%2FML+%26+SWE+roles+(Remote+%2F+Relocation)"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=36&lines=Shipping+production+RAG+%26+AI+systems%2C+not+just+notebooks;Full-stack+ML+engineering+with+CI%2FCD+%26+automated+testing;Open+to+entry-level+DS%2C+AI%2FML+%26+SWE+roles+(Remote+%2F+Relocation)"
     alt="Animated engineering focus"
   />
 </p>
 
-<!-- Primary CTA Bar (Clean SVG Icons, Unified Accent) -->
+<!-- Primary CTA Bar (Clean SVG Icons, Unified Blue/Cyan Accent) -->
 <p align="center">
   <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/View_Projects-GitHub-6366F1?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="View Projects" />
+    <img src="https://img.shields.io/badge/View_Projects-GitHub-0EA5E9?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="View Projects" />
   </a>
   <a href="https://vivekjpoojary.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Site-4F46E5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-2563EB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/vivekjpoojary/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-6366F1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0284C7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
   </a>
   <a href="mailto:vivekjpoojary@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get_in_Touch-4F46E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Get_in_Touch-3B82F6?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
 
 ## About
 
@@ -59,13 +59,13 @@
         <b>Goal:</b> MS in Data Science
       </p>
       <p>
-        <img src="https://img.shields.io/badge/Status-Open_to_Work-6366F1?style=flat-square&logo=githubactions&logoColor=white&labelColor=0D1117" alt="Open to Work" />
+        <img src="https://img.shields.io/badge/Status-Open_to_Work-0EA5E9?style=flat-square&logo=githubactions&logoColor=white&labelColor=0D1117" alt="Open to Work" />
       </p>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
 
 ## Skills
 
@@ -105,7 +105,7 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
 
 ## Featured Projects
 
@@ -125,10 +125,10 @@
       </p>
       <p>
         <a href="https://github.com/vivekjpoojary/docmind-ai">
-          <img src="https://img.shields.io/badge/GitHub-docmind--ai-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="DocMind AI Repository" />
+          <img src="https://img.shields.io/badge/GitHub-docmind--ai-0EA5E9?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="DocMind AI Repository" />
         </a>
         <a href="https://vivekjpoojary.vercel.app">
-          <img src="https://img.shields.io/badge/Portfolio-Details-312E81?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio Details" />
+          <img src="https://img.shields.io/badge/Portfolio-Details-1D4ED8?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio Details" />
         </a>
       </p>
     </td>
@@ -143,7 +143,7 @@
       <p><code>React (Vite)</code> <code>Django REST Framework</code> <code>SQLite</code> <code>scikit-learn</code> <code>JWT RBAC</code></p>
       <p>
         <a href="https://github.com/vivekjpoojary/PlayPoint">
-          <img src="https://img.shields.io/badge/GitHub-PlayPoint-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="PlayPoint Repository" />
+          <img src="https://img.shields.io/badge/GitHub-PlayPoint-0EA5E9?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="PlayPoint Repository" />
         </a>
       </p>
     </td>
@@ -156,7 +156,7 @@
       <p><code>Python</code> <code>Pandas</code> <code>scikit-learn</code> <code>GridSearchCV</code> <code>Folium</code></p>
       <p>
         <a href="https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success">
-          <img src="https://img.shields.io/badge/GitHub-SpaceX_ML-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="SpaceX Repository" />
+          <img src="https://img.shields.io/badge/GitHub-SpaceX_ML-0EA5E9?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="SpaceX Repository" />
         </a>
       </p>
     </td>
@@ -171,7 +171,7 @@
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>PWA</code> <code>GitHub Actions</code></p>
       <p>
         <a href="https://github.com/vivekjpoojary/Immortals">
-          <img src="https://img.shields.io/badge/GitHub-Immortals-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="Immortals Repository" />
+          <img src="https://img.shields.io/badge/GitHub-Immortals-0EA5E9?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="Immortals Repository" />
         </a>
       </p>
     </td>
@@ -184,14 +184,14 @@
       <p><code>Python</code> <code>Pandas</code></p>
       <p>
         <a href="https://github.com/vivekjpoojary/funnel-dropoff-analysis">
-          <img src="https://img.shields.io/badge/GitHub-Funnel_Analysis-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="Funnel Analysis Repository" />
+          <img src="https://img.shields.io/badge/GitHub-Funnel_Analysis-0EA5E9?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="Funnel Analysis Repository" />
         </a>
       </p>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
 
 ## Education, Experience &amp; Certifications
 
@@ -228,26 +228,26 @@
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
 
 ## GitHub Activity &amp; Metrics
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=818CF8&currStreakLabel=A5B4FC" alt="GitHub contribution streak" />
+    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=38BDF8&currStreakLabel=7DD3FC" alt="GitHub contribution streak" />
   </a>
 </p>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=vivekjpoojary&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A5B4FC&icon_color=6366F1&text_color=CBD5E1" alt="GitHub stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekjpoojary&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A5B4FC&text_color=CBD5E1" alt="Most used languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=vivekjpoojary&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=0EA5E9&text_color=CBD5E1" alt="GitHub stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekjpoojary&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=CBD5E1" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekjpoojary&bg_color=0D1117&color=A5B4FC&line=6366F1&point=818CF8&area=true&area_color=6366F1&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekjpoojary&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=7DD3FC&area=true&area_color=0EA5E9&hide_border=true" alt="Contribution activity graph" width="100%" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,0EA5E9,0D1117" width="100%" alt="" />
 
 ## Contact
 
@@ -257,18 +257,18 @@
 
 <p align="center">
   <a href="mailto:vivekjpoojary@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vivekjpoojary%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-vivekjpoojary%40gmail.com-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
   </a>
   <a href="https://www.linkedin.com/in/vivekjpoojary/">
-    <img src="https://img.shields.io/badge/LinkedIn-vivekjpoojary-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-vivekjpoojary-0284C7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
   </a>
   <a href="https://vivekjpoojary.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-vivekjpoojary.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-vivekjpoojary.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
   </a>
   <a href="https://github.com/vivekjpoojary">
-    <img src="https://img.shields.io/badge/GitHub-vivekjpoojary-4F46E5?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-vivekjpoojary-3B82F6?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Views&color=312E81&style=for-the-badge&labelColor=0D1117" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Views&color=1D4ED8&style=for-the-badge&labelColor=0D1117" alt="Profile views" />
 </p>
 
 <p align="center">
@@ -277,7 +277,7 @@
 
 <!-- Animated Gradient Footer -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&height=115&color=gradient&customColorList=0B0F19,1E1B4B,312E81,6366F1&section=footer&text=Thank%20you%20for%20visiting&fontSize=18&fontColor=F8FAFC&fontAlignY=65&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&height=115&color=gradient&customColorList=0B0F19,0F172A,1E3A8A,0EA5E9&section=footer&text=Thank%20you%20for%20visiting&fontSize=18&fontColor=F8FAFC&fontAlignY=65&animation=fadeIn"
   width="100%"
   alt="Thank you for visiting"
 />
