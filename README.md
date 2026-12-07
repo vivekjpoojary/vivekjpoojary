@@ -1,206 +1,283 @@
-<!-- Animated Gradient Wave Hero -->
+<!-- Hero: Dark Theme + Single Indigo Accent (#6366F1) + Animated Wave -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=0B0F19,111827,1E1B4B,312E81,4338CA&section=header&text=Vivek%20J%20Poojary&fontSize=48&fontColor=F8FAFC&fontAlignY=36&desc=Data%20Science%20%7C%20AI%2FML%20Engineering%20%7C%20Software%20Engineering&descSize=16&descAlignY=56&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient&customColorList=0B0F19,111827,1E1B4B,312E81,6366F1&section=header&text=Vivek%20J%20Poojary&fontSize=50&fontColor=F8FAFC&fontAlignY=36&desc=Data%20Science%20%7C%20AI%2FML%20Engineering%20%7C%20Full-Stack%20Development&descSize=16&descAlignY=56&animation=fadeIn"
     width="100%"
-    alt="Vivek J Poojary — Data Science, AI/ML Engineering & Software Engineering"
+    alt="Vivek J Poojary — Data Science, AI/ML Engineering & Full-Stack Development"
   />
 </p>
 
-<!-- Animated Role & Focus Typing Banner -->
+<!-- Animated Hero Tagline -->
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1200&color=818CF8&center=true&vCenter=true&width=760&height=36&lines=Shipping+production+RAG+%26+AI+systems%2C+not+just+notebooks;Full-stack+ML+engineering+with+CI%2FCD+%26+automated+testing;Open+to+entry-level+DS%2C+AI%2FML+%26+SWE+roles+(Remote+%2F+Relocation)"
-    alt="Typing animation"
+    alt="Animated engineering focus"
   />
 </p>
 
-<!-- Status & Primary Action Badges -->
+<!-- Primary CTA Bar (Clean SVG Icons, Unified Accent) -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open_to_Work-10B981?style=for-the-badge&labelColor=0D1117" alt="Open to Work" />
-  <img src="https://img.shields.io/badge/Location-Mangalore%2C_India-334155?style=for-the-badge&labelColor=0D1117" alt="Mangalore, India" />
+  <a href="#featured-projects">
+    <img src="https://img.shields.io/badge/View_Projects-GitHub-6366F1?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="View Projects" />
+  </a>
   <a href="https://vivekjpoojary.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-vivekjpoojary.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-4F46E5?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/vivekjpoojary/">
-    <img src="https://img.shields.io/badge/LinkedIn-vivekjpoojary-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-6366F1?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
   </a>
   <a href="mailto:vivekjpoojary@gmail.com">
-    <img src="https://img.shields.io/badge/Email-vivekjpoojary%40gmail.com-38BDF8?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-Get_in_Touch-4F46E5?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=38BDF8,6366F1,8B5CF6" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
 
-## About Me
+## About
 
-Data Science and AI/ML Engineering graduate with working proficiency across the full software development lifecycle. I build and ship **production-grade AI and web applications**—backed by **CI/CD pipelines, automated tests, and live deployments**—rather than stopping at notebook-level prototypes.
-
-- **Currently Pursuing:** MCA at *Sahyadri College of Engineering &amp; Management*
-- **Target Roles:** Entry-level **Data Science**, **AI/ML Engineering**, or **Software Engineering** *(open to remote &amp; relocation)*
-- **Long-Term Goal:** Pursuing an **MS in Data Science**
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=8B5CF6,6366F1,38BDF8" width="100%" alt="" />
-
-## Featured Projects
-
-> Selected work across production RAG systems, full-stack web platforms, and applied machine learning.
-
-<!-- Flagship Project Spotlight -->
+<!-- Asymmetric Bento Grid (62% Summary / 38% Engineering Snapshot) -->
 <table width="100%">
   <tr>
-    <td valign="top">
-      <sup><b>FLAGSHIP · PRODUCTION AI</b></sup>
-      <h3>
-        <a href="https://github.com/vivekjpoojary/docmind-ai">DocMind AI — Production RAG Document Intelligence Platform</a>
-      </h3>
+    <td width="62%" valign="top">
+      <sup><b>PROFILE SUMMARY</b></sup>
+      <h3>Engineering AI &amp; Full-Stack Systems for Production</h3>
       <p>
-        End-to-end retrieval-augmented generation platform supporting <b>PDF, DOCX, and TXT</b> ingestion, per-user isolated <b>FAISS</b> vector indexing, and AI-powered Q&amp;A with <b>page-accurate citations</b>. Secured with JWT authentication and validated via an automated CI pipeline (<b>33/33 tests passing</b> on GitHub Actions).
+        MCA candidate and Data Science &amp; AI/ML Engineering graduate with working proficiency across the full software development lifecycle. I design, build, and deploy <b>production-grade RAG platforms, predictive ML pipelines, and full-stack web applications</b>—backed by automated <code>pytest</code> suites, CI/CD workflows, and live deployments rather than stopping at notebook prototypes.
       </p>
       <p>
-        <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>FAISS</code> <code>FastEmbed</code> <code>Groq LLM</code> <code>JWT</code> <code>GitHub Actions</code>
+        Seeking entry-level roles in <b>Data Science</b>, <b>AI/ML Engineering</b>, or <b>Software Engineering</b> (open to remote work and relocation), with a long-term goal of pursuing an <b>MS in Data Science</b>.
+      </p>
+    </td>
+    <td width="38%" valign="top">
+      <sup><b>SNAPSHOT</b></sup>
+      <h3>Current Focus</h3>
+      <p>
+        <b>Degree:</b> MCA (Pursuing)<br/>
+        <b>Base:</b> Mangalore, India<br/>
+        <b>Status:</b> Open to Entry-Level Roles<br/>
+        <b>Primary Stack:</b> Python · FastAPI · React · FAISS<br/>
+        <b>Goal:</b> MS in Data Science
       </p>
       <p>
-        <a href="https://github.com/vivekjpoojary/docmind-ai">
-          <img src="https://img.shields.io/badge/View_Source-docmind--ai-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="DocMind AI Repository" />
-        </a>
+        <img src="https://img.shields.io/badge/Status-Open_to_Work-6366F1?style=flat-square&logo=githubactions&logoColor=white&labelColor=0D1117" alt="Open to Work" />
       </p>
     </td>
   </tr>
 </table>
 
-<!-- Balanced 2x2 Project Grid -->
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+
+## Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,java,ts,js,postgres,mysql,react,fastapi,django,tailwind,sklearn,pandas,numpy,git,githubactions&theme=dark&perline=8" alt="Technical Stack SVG Icons" />
+</p>
+
+<!-- Grouped Bento Skill Matrix -->
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sup><b>FULL-STACK + ML</b></sup>
-      <h3><a href="https://github.com/vivekjpoojary/PlayPoint">PlayPoint</a></h3>
+      <sup><b>01 · AI &amp; MACHINE LEARNING</b></sup>
       <p>
-        Sports venue booking platform featuring JWT role-based access control (User, Manager, Admin), real-time slot booking with double-booking prevention, and a <b>scikit-learn</b> peak-demand forecasting model.
-      </p>
-      <p><code>React (Vite)</code> <code>Django REST Framework</code> <code>SQLite</code> <code>scikit-learn</code></p>
-      <p>
-        <a href="https://github.com/vivekjpoojary/PlayPoint">
-          <img src="https://img.shields.io/badge/View_Source-PlayPoint-38BDF8?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="PlayPoint Repository" />
-        </a>
+        <code>FAISS</code> <code>FastEmbed</code> <code>Groq LLM</code> <code>RAG Pipelines</code> <code>scikit-learn</code> <code>GridSearchCV</code> <code>Pandas</code> <code>NumPy</code> <code>Folium</code>
       </p>
     </td>
     <td width="50%" valign="top">
-      <sup><b>MACHINE LEARNING</b></sup>
-      <h3><a href="https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success">SpaceX Launch Outcome Prediction</a></h3>
+      <sup><b>02 · FULL-STACK DEVELOPMENT</b></sup>
       <p>
-        Predictive modeling pipeline for SpaceX first-stage booster landings. Benchmarked four classification models—a tuned Decision Tree achieved <b>83.3% accuracy</b>—paired with interactive launch-site geospatial mapping via Folium.
-      </p>
-      <p><code>Python</code> <code>Pandas</code> <code>scikit-learn</code> <code>Folium</code></p>
-      <p>
-        <a href="https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success">
-          <img src="https://img.shields.io/badge/View_Source-SpaceX_ML-818CF8?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="SpaceX Repository" />
-        </a>
+        <code>Python</code> <code>TypeScript</code> <code>JavaScript</code> <code>Java</code> <code>React (Vite)</code> <code>FastAPI</code> <code>Django REST Framework</code> <code>TailwindCSS</code> <code>HTML/CSS</code>
       </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <sup><b>03 · DATABASES &amp; ARCHITECTURE</b></sup>
+      <p>
+        <code>SQL</code> <code>PostgreSQL</code> <code>MySQL</code> <code>SQLite</code> <code>3NF Schema Design</code> <code>JWT Auth &amp; RBAC</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <sup><b>04 · DEVOPS, TESTING &amp; TOOLING</b></sup>
+      <p>
+        <code>Git</code> <code>GitHub Actions</code> <code>CI/CD Pipelines</code> <code>pytest</code> <code>GitHub Pages</code> <code>PWA</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+
+## Featured Projects
+
+<!-- Bento Project Layout: Flagship Full-Width + Asymmetric Rows -->
+<table width="100%">
+  <tr>
+    <td colspan="2" valign="top">
+      <sup><b>FLAGSHIP · PRODUCTION RAG PLATFORM</b></sup>
+      <h3>
+        <a href="https://github.com/vivekjpoojary/docmind-ai">DocMind AI — Document Intelligence &amp; Citation-Grounded Q&amp;A</a>
+      </h3>
+      <p>
+        Production-deployed retrieval-augmented generation system supporting <b>PDF, DOCX, and TXT</b> ingestion, per-user isolated <b>FAISS</b> vector indexing, and grounded Q&amp;A with <b>page-accurate citations</b>. Secured with JWT authentication and validated via an automated CI pipeline (<b>33/33 tests passing</b> on GitHub Actions).
+      </p>
+      <p>
+        <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>FAISS</code> <code>FastEmbed</code> <code>Groq LLM</code> <code>JWT</code> <code>pytest</code> <code>GitHub Actions</code>
+      </p>
+      <p>
+        <a href="https://github.com/vivekjpoojary/docmind-ai">
+          <img src="https://img.shields.io/badge/GitHub-docmind--ai-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="DocMind AI Repository" />
+        </a>
+        <a href="https://vivekjpoojary.vercel.app">
+          <img src="https://img.shields.io/badge/Portfolio-Details-312E81?style=flat-square&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio Details" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="55%" valign="top">
+      <sup><b>FULL-STACK + APPLIED ML</b></sup>
+      <h3><a href="https://github.com/vivekjpoojary/PlayPoint">PlayPoint — Sports Venue Booking &amp; Demand Forecasting</a></h3>
+      <p>
+        Multi-role booking platform featuring JWT-based RBAC (User, Manager, Admin), 3NF-normalized relational data modeling, real-time slot reservation with double-booking prevention, and a <b>scikit-learn</b> Linear Regression model for peak-demand forecasting.
+      </p>
+      <p><code>React (Vite)</code> <code>Django REST Framework</code> <code>SQLite</code> <code>scikit-learn</code> <code>JWT RBAC</code></p>
+      <p>
+        <a href="https://github.com/vivekjpoojary/PlayPoint">
+          <img src="https://img.shields.io/badge/GitHub-PlayPoint-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="PlayPoint Repository" />
+        </a>
+      </p>
+    </td>
+    <td width="45%" valign="top">
+      <sup><b>PREDICTIVE ML</b></sup>
+      <h3><a href="https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success">SpaceX Launch Outcome Prediction</a></h3>
+      <p>
+        Classification benchmark predicting first-stage booster landing success across four models; a tuned Decision Tree with <code>GridSearchCV</code> achieved <b>83.3% accuracy</b>, paired with interactive Folium geospatial launch-site mapping.
+      </p>
+      <p><code>Python</code> <code>Pandas</code> <code>scikit-learn</code> <code>GridSearchCV</code> <code>Folium</code></p>
+      <p>
+        <a href="https://github.com/vivekjpoojary/Analyzing-SpaceX-Launch-Data-to-Predict-First-Stage-Landing-Success">
+          <img src="https://img.shields.io/badge/GitHub-SpaceX_ML-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="SpaceX Repository" />
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="45%" valign="top">
       <sup><b>FRONTEND &amp; CI/CD</b></sup>
       <h3><a href="https://github.com/vivekjpoojary/Immortals">Immortals — Martial Arts &amp; Fitness Academy</a></h3>
       <p>
-        Responsive production website for a Mangaluru-based martial arts &amp; fitness academy showcasing programs, coaches, and branch schedules, shipped as a PWA with automated GitHub Pages CI deployment.
+        Responsive production web app for a Mangaluru-based martial arts &amp; fitness academy highlighting programs, coaching staff, and branch schedules, shipped as a PWA with automated GitHub Pages deployment.
       </p>
       <p><code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>PWA</code> <code>GitHub Actions</code></p>
       <p>
         <a href="https://github.com/vivekjpoojary/Immortals">
-          <img src="https://img.shields.io/badge/View_Source-Immortals-10B981?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="Immortals Repository" />
+          <img src="https://img.shields.io/badge/GitHub-Immortals-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="Immortals Repository" />
         </a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <sup><b>DATA ANALYTICS</b></sup>
+    <td width="55%" valign="top">
+      <sup><b>PRODUCT ANALYTICS</b></sup>
       <h3><a href="https://github.com/vivekjpoojary/funnel-dropoff-analysis">Funnel Drop-off Analysis</a></h3>
       <p>
-        Product funnel telemetry analysis spanning signup through checkout, isolating a single conversion bottleneck responsible for <b>~46% of total user drop-off</b>.
+        Quantitative user-journey analysis spanning signup through checkout, isolating a single conversion bottleneck responsible for <b>~46% of total user drop-off</b> to guide targeted funnel optimization.
       </p>
       <p><code>Python</code> <code>Pandas</code></p>
       <p>
         <a href="https://github.com/vivekjpoojary/funnel-dropoff-analysis">
-          <img src="https://img.shields.io/badge/View_Source-Funnel_Analysis-C084FC?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="Funnel Analysis Repository" />
+          <img src="https://img.shields.io/badge/GitHub-Funnel_Analysis-6366F1?style=flat-square&logo=github&logoColor=white&labelColor=0D1117" alt="Funnel Analysis Repository" />
         </a>
       </p>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=38BDF8,6366F1,8B5CF6" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
 
-## Tech Stack
+## Education, Experience &amp; Certifications
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,java,ts,js,postgres,react,fastapi,django,tailwind,sklearn,pandas,numpy,git,githubactions&theme=dark&perline=7" alt="Technology Stack Icons" />
-</p>
-
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | `Python` `Java` `TypeScript` `JavaScript` `SQL` |
-| **Frameworks &amp; Web** | `FastAPI` `Django` `React` `TailwindCSS` |
-| **Data Science &amp; AI** | `scikit-learn` `Pandas` `NumPy` `FAISS` |
-| **Tooling &amp; CI/CD** | `Git` `GitHub Actions` |
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=8B5CF6,6366F1,38BDF8" width="100%" alt="" />
-
-## Education &amp; Certifications
-
+<!-- Structured Timeline Bento -->
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <sup><b>EDUCATION · CURRENT</b></sup>
+      <sup><b>ACADEMIC TIMELINE</b></sup>
       <h4>Master of Computer Applications (MCA)</h4>
-      <p>Sahyadri College of Engineering &amp; Management<br/><code>Pursuing</code></p>
-      <hr/>
-      <sup><b>EDUCATION · COMPLETED</b></sup>
+      <p>
+        <b>Sahyadri College of Engineering &amp; Management</b><br/>
+        <code>Pursuing</code>
+      </p>
+      <br/>
       <h4>Bachelor of Computer Applications (BCA)</h4>
-      <p>St. Aloysius (Deemed to be University), Mangaluru<br/><code>2026</code> &nbsp; <code>CGPA 8.08</code> · Data Science &amp; AI/ML Engineering</p>
+      <p>
+        <b>St. Aloysius (Deemed to be University), Mangaluru</b><br/>
+        <code>2026</code> · <code>CGPA 8.08 / 10</code><br/>
+        Specialization in Data Science and AI/ML Engineering
+      </p>
     </td>
     <td width="50%" valign="top">
-      <sup><b>CERTIFICATION · IBM</b></sup>
-      <h4>Data Science Professional Certificate</h4>
-      <p>End-to-end applied data science, SQL, Python analytics, data visualization, and machine learning capstone.</p>
-      <hr/>
-      <sup><b>CERTIFICATION · DELOITTE / FORAGE</b></sup>
+      <sup><b>CERTIFICATIONS &amp; VIRTUAL EXPERIENCE</b></sup>
+      <h4>IBM Data Science Professional Certificate</h4>
+      <p>
+        <b>IBM</b> · 10-course specialization covering Python, SQL, data visualization, machine learning, and an applied data science capstone.
+      </p>
+      <br/>
       <h4>Technology Virtual Experience Program</h4>
-      <p>Practical software engineering and technology consulting simulation.</p>
+      <p>
+        <b>Deloitte / Forage</b> · Practical software engineering and technology consulting simulation.
+      </p>
     </td>
   </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=38BDF8,6366F1,8B5CF6" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
 
 ## GitHub Activity &amp; Metrics
 
 <p align="center">
   <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=38BDF8&currStreakLabel=A5B4FC" alt="GitHub contribution streak" />
+    <img src="https://streak-stats.demolab.com/?user=vivekjpoojary&theme=tokyonight&hide_border=true&background=0D1117&ring=6366F1&fire=818CF8&currStreakLabel=A5B4FC" alt="GitHub contribution streak" />
   </a>
 </p>
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=vivekjpoojary&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A5B4FC&icon_color=38BDF8&text_color=CBD5E1" alt="GitHub stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=vivekjpoojary&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A5B4FC&icon_color=6366F1&text_color=CBD5E1" alt="GitHub stats" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vivekjpoojary&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A5B4FC&text_color=CBD5E1" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekjpoojary&bg_color=0D1117&color=A5B4FC&line=6366F1&point=38BDF8&area=true&area_color=6366F1&hide_border=true" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vivekjpoojary&bg_color=0D1117&color=A5B4FC&line=6366F1&point=818CF8&area=true&area_color=6366F1&hide_border=true" alt="Contribution activity graph" width="100%" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=gradient&customColorList=0D1117,6366F1,0D1117" width="100%" alt="" />
+
+## Contact
+
+<p align="center">
+  Open to entry-level opportunities in <b>Data Science</b>, <b>AI/ML Engineering</b>, and <b>Software Engineering</b> (remote or relocation).
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Profile%20Views&color=6366F1&style=for-the-badge&labelColor=0D1117" alt="Profile views" />
+  <a href="mailto:vivekjpoojary@gmail.com">
+    <img src="https://img.shields.io/badge/Email-vivekjpoojary%40gmail.com-6366F1?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/vivekjpoojary/">
+    <img src="https://img.shields.io/badge/LinkedIn-vivekjpoojary-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0D1117" alt="LinkedIn" />
+  </a>
+  <a href="https://vivekjpoojary.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-vivekjpoojary.vercel.app-6366F1?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/vivekjpoojary">
+    <img src="https://img.shields.io/badge/GitHub-vivekjpoojary-4F46E5?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Views&color=312E81&style=for-the-badge&labelColor=0D1117" alt="Profile views" />
 </p>
 
 <p align="center">
-  <sub>Statistics cards come from third-party services. If one does not load, see <a href="https://github.com/vivekjpoojary?tab=repositories">my repositories</a> for live data.</sub>
+  <sub>If any third-party statistics card fails to render, view live data on <a href="https://github.com/vivekjpoojary?tab=repositories">github.com/vivekjpoojary</a>.</sub>
 </p>
 
-<!-- Animated Gradient Wave Footer -->
+<!-- Animated Gradient Footer -->
 <img
-  src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=0B0F19,1E1B4B,4338CA,6366F1&section=footer&text=Thank%20you%20for%20visiting&fontSize=18&fontColor=F8FAFC&fontAlignY=65&animation=fadeIn"
+  src="https://capsule-render.vercel.app/api?type=waving&height=115&color=gradient&customColorList=0B0F19,1E1B4B,312E81,6366F1&section=footer&text=Thank%20you%20for%20visiting&fontSize=18&fontColor=F8FAFC&fontAlignY=65&animation=fadeIn"
   width="100%"
   alt="Thank you for visiting"
 />
