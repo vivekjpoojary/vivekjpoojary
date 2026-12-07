@@ -35,26 +35,26 @@
 
 ## About
 
-<!-- Asymmetric Bento Grid (60% Summary / 40% Animated Developer Visual) -->
+<!-- Asymmetric Bento Grid (62% Summary / 38% Snapshot) -->
 <table width="100%">
   <tr>
-    <td width="60%" valign="top">
+    <td width="62%" valign="top">
       <sup><b>PROFILE SUMMARY</b></sup>
       <p>
         Master of Computer Applications (MCA) candidate at <b>Sahyadri College of Engineering &amp; Management</b> and BCA graduate (<b>8.08 CGPA</b>, St. Aloysius University) with a specialization in Data Science and AI/ML Engineering. I architect and deploy end-to-end <b>retrieval-augmented generation (RAG) platforms, predictive machine learning models, and full-stack web systems</b> backed by automated <code>pytest</code> suites and CI/CD pipelines.
       </p>
+    </td>
+    <td width="38%" valign="top">
+      <sup><b>AT A GLANCE</b></sup>
       <p>
-        <b>Education:</b> MCA @ Sahyadri College (Pursuing) · BCA 8.08 CGPA<br/>
-        <b>Highlights:</b> NASSCOM AI &amp; ML Gold (92%) · IBM Data Science Certified<br/>
+        <b>Education:</b> MCA @ Sahyadri College (Pursuing)<br/>
+        <b>Highlights:</b> NASSCOM AI &amp; ML Gold (92%) · IBM Certified<br/>
         <b>Location:</b> Mangalore, India (Remote / Relocation)<br/>
-        <b>Open To:</b> Entry-level <b>Data Science</b> and <b>Software Engineering</b> roles
+        <b>Open To:</b> <b>Data Science</b> &amp; <b>Software Engineering</b>
       </p>
       <p>
         <img src="https://img.shields.io/badge/Open_To-Data_Science_%7C_Software_Engineering-0EA5E9?style=flat-square&logo=githubactions&logoColor=white&labelColor=0D1117" alt="Open to Data Science and Software Engineering" />
       </p>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <img src="https://user-images.githubusercontent.com/74038190/212746035-d5c61762-973c-44c0-aec7-887f3b7690e3.gif" width="230" alt="Animated developer coding on laptop" />
     </td>
   </tr>
 </table>
