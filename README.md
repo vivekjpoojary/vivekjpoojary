@@ -271,10 +271,6 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vivekjpoojary&theme=tokyonight" alt="GitHub contribution activity summary" width="100%" />
 </p>
 
-<p align="center">
-  <sup><b>CONTRIBUTION ACTIVITY</b></sup><br/>
-  <img src="https://ghchart.rshah.org/0EA5E9/vivekjpoojary" alt="GitHub contribution dots chart" width="100%" />
-</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=vivekjpoojary&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile views" />
